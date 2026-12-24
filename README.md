@@ -1,3 +1,5 @@
+<p align="center"><img src="silkyline-player-icon-512.png" alt="Silkyline Player logo" width="180"></p>
+
 # Silkyline Player – FM Radio, Video & Music
 
 Silkyline Player is a premium dark Android media player for everyday entertainment. Enjoy FM radio and internet radio stations from around the world, watch videos in a smooth video player, and listen to your favourite tracks with a powerful music player and audio player — all in one modern app with an English interface.
