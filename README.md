@@ -25,3 +25,11 @@ Download the latest version from the [latest release](https://github.com/dilbar1
 - Developer: Silkyline
 - Contact: silkylineai@gmail.com
 - Website: [silkylineai.wordpress.com](https://silkylineai.wordpress.com)
+
+
+## Screenshots
+
+<img src="screenshots/01-local-home.png" width="200" alt="Local home">
+<img src="screenshots/02-video-player.png" width="200" alt="Video player">
+<img src="screenshots/03-music.png" width="200" alt="Music">
+<img src="screenshots/04-radio.png" width="200" alt="Radio">
